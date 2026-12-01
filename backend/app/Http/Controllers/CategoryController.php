@@ -28,8 +28,6 @@ class CategoryController extends Controller
 
         $category = Category::where("slug", $slug)->firstOrFail();
 
-        $category = Category::where("slug", $slug)->firstOrFail();
-
         $page = $validated["page"] ?? 1;
         $limit = $validated["limit"] ?? 10;
 

@@ -20,6 +20,7 @@ class ProductController extends Controller
         $limit = $validated["limit"] ?? 10;
 
         $products = Product::query()
+            ->with("category")
             ->where("stock", ">", 0)
             ->paginate($limit, page: $page);
         return ProductResource::collection($products);
