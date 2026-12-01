@@ -66,9 +66,9 @@ export default function Header() {
                         </Tooltip.Content>
                     </Tooltip>
 
-                    <Link href="/about">
-                        Подробней
-                    </Link>
+                    {/*<Link href="/about">*/}
+                    {/*    Подробней*/}
+                    {/*</Link>*/}
                 </nav>
                 <Tooltip delay={0}>
                     <Tooltip.Trigger>

@@ -14,7 +14,7 @@ export default function ProductList({category=null}) {
 
     const getProducts = async () => {
         try{
-            const response = await apiFetch(`/products?page=${page}`);
+            const response = await apiFetch(`/products?page=${page}&limit=12`);
             setProducts(response.data.data);
             setTotalPages(response.data.meta.last_page);
         }
@@ -24,7 +24,7 @@ export default function ProductList({category=null}) {
 
     const getProductsInCategory = async () => {
         try{
-            const response = await apiFetch(`/categories/${category}/products`);
+            const response = await apiFetch(`/categories/${category}/products?limit=12`);
             setProducts(response.data.data);
             setTotalPages(response.data.meta.last_page);
         }
