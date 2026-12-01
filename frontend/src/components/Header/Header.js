@@ -28,7 +28,7 @@ export default function Header() {
 
     return (
         <Surface
-            className={"fixed w-full h-[var(--header-height)] backdrop-blur-md bg-background/70 top-0 left-0 flex items-center"}
+            className={"fixed w-full h-[var(--header-height)] backdrop-blur-md bg-background/70 top-0 left-0 flex items-center z-1000"}
             variant={"default"}
         >
             <div className={"pl-15 pr-15 w-full flex justify-between items-center"}>
