@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "@heroui/styles";
 
+
+
 :root,
 .light,
 .default,
@@ -47,6 +49,9 @@
     /* Font Family */
     /* Make sure to load Inter font in your app */
     --font-sans: var(--font-inter);
+
+
+    --header-height: 70px;
 }
 
 .dark,
@@ -85,4 +90,9 @@
     --warning: oklch(0.8803 0.1348 86.06);
     --warning-foreground: oklch(15% 0.0404 86.06);
     --accent-soft-foreground: oklch(0.9848 0 0);
+}
+
+
+.content{
+    padding-top: calc(var(--header-height) + 4px);
 }
