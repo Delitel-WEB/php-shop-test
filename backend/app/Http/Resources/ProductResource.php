@@ -20,6 +20,14 @@ class ProductResource extends JsonResource
             "description"=> $this->description,
             "price"=> $this->price,
             "image"=> $this->image,
+            "category" => $this->category
+            ?
+            [
+                "id" => $this->category->id,
+                "name" => $this->category->name,
+                "slug" => $this->category->slug,
+            ]
+            : null
         ];
     }
 }
